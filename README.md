@@ -238,6 +238,7 @@ A structured repository of Python practice problems, examples, and experimental 
 | [0070-climbing-stairs](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0189-rotate-array) |
+| [0258-add-digits](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0342-power-of-four) |
@@ -348,6 +349,7 @@ A structured repository of Python practice problems, examples, and experimental 
 | ------- |
 | [0043-multiply-strings](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0067-add-binary) |
+| [0258-add-digits](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0412-fizz-buzz) |
 | [0735-asteroid-collision](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0844-backspace-string-compare) |
@@ -560,4 +562,8 @@ A structured repository of Python practice problems, examples, and experimental 
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Kunal-Chachane/Python_Practice/tree/master/2778-sum-of-squares-of-special-elements) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
