@@ -245,6 +245,7 @@ A structured repository of Python practice problems, examples, and experimental 
 | [1518-water-bottles](https://github.com/Kunal-Chachane/Python_Practice/tree/master/1518-water-bottles) |
 | [1903-largest-odd-number-in-string](https://github.com/Kunal-Chachane/Python_Practice/tree/master/1903-largest-odd-number-in-string) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Kunal-Chachane/Python_Practice/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
+| [2544-alternating-digit-sum](https://github.com/Kunal-Chachane/Python_Practice/tree/master/2544-alternating-digit-sum) |
 | [2549-count-distinct-numbers-on-board](https://github.com/Kunal-Chachane/Python_Practice/tree/master/2549-count-distinct-numbers-on-board) |
 | [3084-count-substrings-starting-and-ending-with-given-character](https://github.com/Kunal-Chachane/Python_Practice/tree/master/3084-count-substrings-starting-and-ending-with-given-character) |
 | [3945-digit-frequency-score](https://github.com/Kunal-Chachane/Python_Practice/tree/master/3945-digit-frequency-score) |
