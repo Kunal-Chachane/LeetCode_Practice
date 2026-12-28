@@ -1,9 +1,8 @@
 class Solution(object):
     def addDigits(self, num):
-        while num >= 10:
+        while num > 9:
             s = 0
-            while num > 0:
-                s += num % 10
-                num = num // 10
+            for i in str(num):
+                s += int(i)
             num = s
         return num
