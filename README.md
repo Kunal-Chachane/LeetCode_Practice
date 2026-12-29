@@ -157,6 +157,7 @@ A structured repository of Python practice problems, examples, and experimental 
 | [0141-linked-list-cycle](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0268-missing-number) |
@@ -238,6 +239,7 @@ A structured repository of Python practice problems, examples, and experimental 
 | [0070-climbing-stairs](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0268-missing-number) |
@@ -273,6 +275,7 @@ A structured repository of Python practice problems, examples, and experimental 
 | [0151-reverse-words-in-a-string](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0165-compare-version-numbers) |
 | [0189-rotate-array](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0234-palindrome-linked-list) |
 | [0455-assign-cookies](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0455-assign-cookies) |
 | [0844-backspace-string-compare](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0844-backspace-string-compare) |
@@ -567,4 +570,8 @@ A structured repository of Python practice problems, examples, and experimental 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0258-add-digits) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
