@@ -55,6 +55,7 @@ A structured repository of Python practice problems, examples, and experimental 
 | [0922-sort-array-by-parity-ii](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0922-sort-array-by-parity-ii) |
 | [0946-validate-stack-sequences](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0946-validate-stack-sequences) |
 | [1122-relative-sort-array](https://github.com/Kunal-Chachane/Python_Practice/tree/master/1122-relative-sort-array) |
+| [1389-create-target-array-in-the-given-order](https://github.com/Kunal-Chachane/Python_Practice/tree/master/1389-create-target-array-in-the-given-order) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Kunal-Chachane/Python_Practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Kunal-Chachane/Python_Practice/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Kunal-Chachane/Python_Practice/tree/master/1441-build-an-array-with-stack-operations) |
@@ -358,6 +359,7 @@ A structured repository of Python practice problems, examples, and experimental 
 | [0735-asteroid-collision](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0844-backspace-string-compare) |
 | [0946-validate-stack-sequences](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0946-validate-stack-sequences) |
+| [1389-create-target-array-in-the-given-order](https://github.com/Kunal-Chachane/Python_Practice/tree/master/1389-create-target-array-in-the-given-order) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Kunal-Chachane/Python_Practice/tree/master/1441-build-an-array-with-stack-operations) |
 | [1518-water-bottles](https://github.com/Kunal-Chachane/Python_Practice/tree/master/1518-water-bottles) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Kunal-Chachane/Python_Practice/tree/master/2149-rearrange-array-elements-by-sign) |
