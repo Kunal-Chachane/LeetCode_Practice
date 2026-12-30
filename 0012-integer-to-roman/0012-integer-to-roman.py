@@ -15,5 +15,4 @@ class Solution(object):
             while num >= values[i]:
                 result += symbols[i]
                 num -= values[i]
-
         return result
