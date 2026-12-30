@@ -54,6 +54,7 @@ A structured repository of Python practice problems, examples, and experimental 
 | [0905-sort-array-by-parity](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0922-sort-array-by-parity-ii) |
 | [0946-validate-stack-sequences](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0946-validate-stack-sequences) |
+| [0989-add-to-array-form-of-integer](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0989-add-to-array-form-of-integer) |
 | [1122-relative-sort-array](https://github.com/Kunal-Chachane/Python_Practice/tree/master/1122-relative-sort-array) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Kunal-Chachane/Python_Practice/tree/master/1389-create-target-array-in-the-given-order) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Kunal-Chachane/Python_Practice/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -248,6 +249,7 @@ A structured repository of Python practice problems, examples, and experimental 
 | [0268-missing-number](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0412-fizz-buzz) |
+| [0989-add-to-array-form-of-integer](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0989-add-to-array-form-of-integer) |
 | [1518-water-bottles](https://github.com/Kunal-Chachane/Python_Practice/tree/master/1518-water-bottles) |
 | [1903-largest-odd-number-in-string](https://github.com/Kunal-Chachane/Python_Practice/tree/master/1903-largest-odd-number-in-string) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Kunal-Chachane/Python_Practice/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
