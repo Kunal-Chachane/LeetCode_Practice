@@ -242,6 +242,7 @@ A structured repository of Python practice problems, examples, and experimental 
 | [0067-add-binary](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0096-unique-binary-search-trees) |
+| [0172-factorial-trailing-zeroes](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/Kunal-Chachane/Python_Practice/tree/master/0258-add-digits) |
